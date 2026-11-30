@@ -1,0 +1,33 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment files
+.env
+
+# Application runtime outputs
+application/output/*.db
+application/output/*.db-journal
+application/output/*.db-wal
+application/output/*.png
+application/output/*.log
+!application/output/.gitkeep
+
+# Local submission and review backup archives (kept on local machine, not in repo)
+project/
+_review_backup/
+submission/
+
+# IDE and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
